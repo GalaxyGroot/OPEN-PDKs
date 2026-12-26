@@ -73,10 +73,17 @@ bindings of IIC-OSIC-TOOLS are not loaded. The build stops if a new version need
 Windows does not distinguish `sky130_fd_io__sio_clamp_pcap_4x5.mag` from
 `..._Pcap_4x5.mag`, so a copy on Windows has only one of these two.
 
-## Releases
+## Publish
 
-A tag such as `v1.0.0` builds and tests the image on GitHub and publishes it with that version and
-as `latest`, for Intel/AMD and ARM computers.
+The image is built, tested and uploaded from a computer that has IIC-OSIC-TOOLS (17 GB):
+
+```sh
+docker login ghcr.io
+docker tag open-pdks ghcr.io/galaxygroot/open-pdks:1.0.0
+docker push ghcr.io/galaxygroot/open-pdks:1.0.0
+```
+
+The same with `latest` in place of the version.
 
 ## Licences
 
